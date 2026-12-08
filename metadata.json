@@ -1,0 +1,10 @@
+{
+    "name":  "LeafLens — Crop Leaf Vision Under Domain Shift",
+    "description":  "Educational computer vision workbench investigating leaf-disease classification robustness, plant-level splitting, calibration, and abstention under changing lighting, cameras, and backgrounds.",
+    "requestFramePermissions":  [
+
+                                ],
+    "majorCapabilities":  [
+
+                          ]
+}
